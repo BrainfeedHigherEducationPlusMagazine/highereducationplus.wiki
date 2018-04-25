@@ -1,1 +1,1 @@
-Welcome to the highereducationplus wiki!
+https://highereducationplus.com/
